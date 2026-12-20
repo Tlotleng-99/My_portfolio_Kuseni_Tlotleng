@@ -468,3 +468,135 @@ a { color: inherit; }
   color: #171a1f;
   border: 1px solid #d5dbe3;
 }
+/* ===== Cloud Blue Accent ===== */
+
+.cloud-card {
+  position: relative;
+  overflow: hidden;
+
+  border: 1px solid #626b78;
+  border-top: 2px solid #5aa9ff;
+
+  transition: all 0.3s ease;
+}
+
+/* Blue metallic line */
+
+.cloud-card::before {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 3px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #5aa9ff,
+    #b8c0cc,
+    transparent
+  );
+}
+
+/* Blue hover glow */
+
+.cloud-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #5aa9ff;
+
+  box-shadow:
+    0 0 15px rgba(90, 169, 255, 0.15),
+    0 10px 30px rgba(0, 0, 0, 0.4);
+}
+/* ===== Project Card Accents ===== */
+
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #5aa9ff,
+    transparent
+  );
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover::after {
+  opacity: 1;
+}
+
+/* ===== Cloud Blue Glass Panels ===== */
+
+.panel,
+.card,
+.cert,
+.repo,
+.cloud-card,
+.skill__tile,
+.flow__box {
+
+  border: 1px solid rgba(90, 169, 255, 0.35);
+
+  box-shadow:
+    0 0 12px rgba(90, 169, 255, 0.08),
+    inset 0 1px 1px rgba(90, 169, 255, 0.15),
+    0 8px 24px rgba(0, 0, 0, 0.25);
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+/* ===== Blue Glass Hover Effect ===== */
+
+.panel:hover,
+.card:hover,
+.cert:hover,
+.repo:hover,
+.cloud-card:hover,
+.skill__tile:hover,
+.flow__box:hover {
+
+  border-color: #5aa9ff;
+
+  box-shadow:
+    0 0 18px rgba(90, 169, 255, 0.25),
+    0 0 35px rgba(90, 169, 255, 0.10),
+    0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== Metallic Glass Edge ===== */
+
+[data-theme="dark"] .panel,
+[data-theme="dark"] .card,
+[data-theme="dark"] .cert,
+[data-theme="dark"] .repo,
+[data-theme="dark"] .cloud-card {
+
+  border-top: 2px solid rgba(90, 169, 255, 0.65);
+
+  background-image: linear-gradient(
+    145deg,
+    rgba(90, 169, 255, 0.05),
+    transparent 45%
+  );
+}
