@@ -600,3 +600,8 @@ a { color: inherit; }
     transparent 45%
   );
 }
+.skill__tile img {
+  object-fit: contain;
+  filter: none;
+  opacity: 1;
+}
