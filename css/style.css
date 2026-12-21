@@ -609,3 +609,14 @@ a { color: inherit; }
   filter: none;
   opacity: 1;
 }
+
+.card__media--code {
+  background: radial-gradient(
+    circle at 50% 120%,
+    #6554b8 0%,
+    #302653 60%,
+    #171426 100%
+  );
+
+  color: #eee8ff;
+}
