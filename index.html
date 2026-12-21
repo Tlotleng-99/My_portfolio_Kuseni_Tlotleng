@@ -177,6 +177,18 @@
             <!-- Logos load from the Devicon CDN. If one fails to load, the label underneath still shows. -->
             <li class="skill"><span class="skill__tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="34" height="34" loading="lazy"></span><span class="skill__label">Python</span></li>
             <li class="skill"><span class="skill__tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" width="34" height="34" loading="lazy"></span><span class="skill__label">Java</span></li>
+            <li class="skill">
+  <span class="skill__tile">
+    <img
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/intellij/intellij-original.svg"
+      alt=""
+      width="34"
+      height="34"
+      loading="lazy"
+    >
+  </span>
+  <span class="skill__label">IntelliJ IDEA</span>
+</li>
             <li class="skill"><span class="skill__tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="" width="40" height="34" loading="lazy"></span><span class="skill__label">AWS</span></li>
             <li class="skill">
   <span class="skill__tile">
@@ -251,28 +263,34 @@
             </div>
           </article>
 
-          <article class="card">
-            <div class="card__media card__media--shield">
-              <svg viewBox="0 0 56 64" width="70" height="80" aria-hidden="true"><path d="M28 5 8 12v17c0 14 8.5 25 20 30 11.500-5 20-16 20-30V12Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><rect x="20" y="27" width="16" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M23 27v-4a5 5 0 0 1 10 0v4" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>
-            </div>
-            <div class="card__body">
-              <h3 class="card__title">Safeguard</h3>
-              <p class="card__text">A file scanner built as a cybersecurity project, with a recorded walkthrough of how it works.</p>
-              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Security</li></ul>
-              <a class="card__link" href="https://github.com/Tlotleng-99/Safeguard" target="_blank" rel="noopener">View on GitHub</a>
-            </div>
-          </article>
+        <article class="card">
+    <span class="card__category">Software Engineering</span>
+
+    <h3>Safeguard</h3>
+
+    <p>
+        A Java-based cybersecurity learning application
+        featuring file inspection, SHA-256 hashing,
+        signature matching and persistent scan history.
+    </p>
+
+    <div class="card__features">
+        <span>Java</span>
+        <span>Spring Boot</span>
+        <span>H2 Database</span>
+        <span>JUnit</span>
+        <span>REST API</span>
+    </div>
+
+    <a href="https://github.com/Tlotleng-99/Safeguard"
+       target="_blank" rel="noopener noreferrer"
+       class="btn">
+        View Project
+    </a>
+</article>
         </div>
 
-        <div class="progress panel">
-          <h3 class="progress__title">In progress</h3>
-          <ul class="progress__list">
-            <li><strong>Pulse</strong> combines an API tracking system with an AI-monitored client-server architecture.</li>
-            <li><strong>Country finder</strong> is a Python project that consumes a public REST API.</li>
-            <li><strong>Student sign-in system</strong> is a team project for Ekurhuleni West College students.</li>
-          </ul>
-        </div>
-      </div>
+      
     </section>
 
     <!-- ============ Architecture ============ -->
