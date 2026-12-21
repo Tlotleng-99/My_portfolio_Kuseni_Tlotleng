@@ -263,7 +263,11 @@ a { color: inherit; }
 .skill__label { font-size: 0.8rem; color: var(--muted); text-align: center; }
 
 /* ---------- Project cards ---------- */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
 .card {
   display: flex; flex-direction: column;
   background: var(--surface);
