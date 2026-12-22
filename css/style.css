@@ -702,10 +702,3 @@ a { color: inherit; }
                 box-shadow 0.3s ease;
 }
 
-.about__photo:hover {
-    transform: scale(1.05);
-
-    box-shadow:
-        0 0 20px rgba(90, 169, 255, 0.6),
-        0 0 40px rgba(90, 169, 255, 0.25);
-}

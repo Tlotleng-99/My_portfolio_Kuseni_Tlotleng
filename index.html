@@ -40,7 +40,7 @@
           <svg class="icon icon--sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           <svg class="icon icon--moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         </button>
-        <a class="btn btn--ghost btn--small" href="assets/Kuseni_Tlotleng_CV.pdf" download>Download CV</a>
+        <a class="btn btn--ghost btn--small" href="assets/CV - Kuseni Tlotleng.pdf" download>Download CV</a>
         <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
@@ -99,8 +99,13 @@
             <path d="M150 300C90 300 60 260 70 220 80 180 120 165 150 172 160 120 215 85 270 100 320 112 345 150 350 180 400 175 445 205 440 250 436 285 405 300 370 300Z"
                   fill="url(#cloudFill)" stroke="url(#cloudStroke)" stroke-width="3" filter="url(#glow)"/>
             <g transform="translate(178 192)">
+              <defs>
+                <clipPath id="laptopScreenClip">
+                  <rect x="5" y="5" width="160" height="98" rx="7"/>
+                </clipPath>
+              </defs>
               <rect width="170" height="108" rx="10" fill="url(#screenFill)" stroke="#ffffff" stroke-opacity=".28" stroke-width="2"/>
-              <text x="85" y="66" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="30" fill="#8ac4ff">&lt;/&gt;</text>
+              <image href="./assets/images/hero-profile.jpg" x="5" y="5" width="160" height="98" preserveAspectRatio="xMidYMid slice" clip-path="url(#laptopScreenClip)"/>
               <path d="M-14 118h198l-14 14H0Z" fill="#161b24" stroke="#ffffff" stroke-opacity=".22"/>
             </g>
           </svg>
@@ -119,14 +124,6 @@
           <h2 class="section__title">About me</h2>
           <p class="section__sub">Software engineering student, building toward cloud engineering.</p>
         </header>
-
-        <div class="about">
-          <div class="about__text">
-                      <img
-              src="images/WhatsApp Image 2026-12-22 at 20.18.27"
-              alt="Kuseni Tlotleng"
-              class="about__photo"
-          >
             <p>
               I'm studying software engineering at WeThinkCode_ (NQF Level 6, finishing in February 2027).
               I work mainly in Java and Python and use REST APIs, Docker, CI/CD pipelines, Git and Linux.
