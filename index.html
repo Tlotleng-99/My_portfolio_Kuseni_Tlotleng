@@ -96,18 +96,37 @@
             </defs>
             <ellipse cx="270" cy="352" rx="190" ry="26" fill="#5aa9ff" opacity=".12"/>
             <ellipse cx="270" cy="346" rx="150" ry="16" fill="none" stroke="#5aa9ff" stroke-opacity=".35"/>
-            <path d="M150 300C90 300 60 260 70 220 80 180 120 165 150 172 160 120 215 85 270 100 320 112 345 150 350 180 400 175 445 205 440 250 436 285 405 300 370 300Z"
-                  fill="url(#cloudFill)" stroke="url(#cloudStroke)" stroke-width="3" filter="url(#glow)"/>
-            <g transform="translate(178 192)">
-              <defs>
-                <clipPath id="laptopScreenClip">
-                  <rect x="5" y="5" width="160" height="98" rx="7"/>
-                </clipPath>
-              </defs>
-              <rect width="170" height="108" rx="10" fill="url(#screenFill)" stroke="#ffffff" stroke-opacity=".28" stroke-width="2"/>
-              <image href="./assets/images/hero-profile.jpg" x="5" y="5" width="160" height="98" preserveAspectRatio="xMidYMid slice" clip-path="url(#laptopScreenClip)"/>
-              <path d="M-14 118h198l-14 14H0Z" fill="#161b24" stroke="#ffffff" stroke-opacity=".22"/>
-            </g>
+           <g transform="translate(255 205) scale(1.25) translate(-255 -205)">
+
+        <path d="M150 300C90 300 60 260 70 220
+                80 180 120 165 150 172
+                160 120 215 85 270 100
+                320 112 345 150 350 180
+                400 175 445 205 440 250
+                436 285 405 300 370 300Z"
+              fill="url(#cloudFill)"
+              stroke="url(#cloudStroke)"
+              stroke-width="3"
+              filter="url(#glow)"/>
+
+     <g transform="translate(240 205)">
+  <defs>
+    <clipPath id="profileCircle">
+      <circle cx="0" cy="0" r="100"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="0" cy="0" r="104"
+          fill="#101820"
+          stroke="#5aa9ff"
+          stroke-width="4"/>
+
+  <image href="./assets/images/hero-profile.jpg"
+         x="-100" y="-100"
+         width="200" height="200"
+         preserveAspectRatio="xMidYMid slice"
+         clip-path="url(#profileCircle)"/>
+</g>
           </svg>
           <span class="chip chip--float chip--aws">AWS</span>
           <span class="chip chip--float chip--java">Java</span>
