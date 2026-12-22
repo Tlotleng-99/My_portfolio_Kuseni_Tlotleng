@@ -684,3 +684,28 @@ a { color: inherit; }
 
   color: #eee8ff;
 }
+
+/* ===== Profile Photo ===== */
+
+.about__photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #5aa9ff;
+
+    box-shadow:
+        0 0 15px rgba(90, 169, 255, 0.35),
+        0 0 30px rgba(90, 169, 255, 0.15);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.about__photo:hover {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 20px rgba(90, 169, 255, 0.6),
+        0 0 40px rgba(90, 169, 255, 0.25);
+}
