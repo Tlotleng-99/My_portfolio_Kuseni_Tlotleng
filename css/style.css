@@ -197,7 +197,71 @@ a { color: inherit; }
   background: var(--surface-strong); border: 1px solid var(--line); border-radius: 999px;
   backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
 }
-.chip--float { position: absolute; box-shadow: var(--shadow); }
+/* ===== Floating Cloud Resources ===== */
+
+.chip--float {
+  position: absolute;
+  border: 1.5px solid #5aa9ff;
+
+  box-shadow:
+    0 0 10px rgba(90, 169, 255, 0.45),
+    0 0 20px rgba(90, 169, 255, 0.20);
+
+  animation: floatResource 4s ease-in-out infinite;
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+
+  z-index: 2;
+}
+
+/* Floating animation */
+
+@keyframes floatResource {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Stronger blue glow on hover */
+
+.chip--float:hover {
+  border-color: #8ac4ff;
+
+  box-shadow:
+    0 0 15px rgba(90, 169, 255, 0.75),
+    0 0 30px rgba(90, 169, 255, 0.35);
+
+  animation-play-state: paused;
+}
+.chip--aws {
+  top: 6%;
+  left: 40%;
+  animation-delay: 0s;
+}
+
+.chip--java {
+  top: 36%;
+  right: 0;
+  animation-delay: 1s;
+}
+
+.chip--python {
+  top: 22%;
+  left: 6%;
+  animation-delay: 2s;
+}
+
+.chip--docker {
+  bottom: 8%;
+  right: 6%;
+  animation-delay: 0.5s;
+}
 .chip--aws { top: 6%; left: 40%; }
 .chip--java { top: 36%; right: 0; }
 .chip--python { top: 22%; left: 6%; }
