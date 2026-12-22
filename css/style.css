@@ -702,3 +702,12 @@ a { color: inherit; }
                 box-shadow 0.3s ease;
 }
 
+/* Fix missing project descriptions */
+.card__text {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 10px 0;
+}

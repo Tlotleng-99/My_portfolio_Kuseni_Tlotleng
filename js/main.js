@@ -190,7 +190,7 @@
         el(
           "span",
           "repo__desc",
-          repo.description || "No description yet."
+        
         )
       );
 
